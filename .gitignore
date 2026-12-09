@@ -216,3 +216,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local agent instructions & change logs (not pushed to GitHub)
+agents.md
+AGENTS.md
+/md/
