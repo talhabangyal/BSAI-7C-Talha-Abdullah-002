@@ -116,3 +116,61 @@ pip install pandas numpy matplotlib seaborn scipy jupyter ipykernel
 Task 4 produces `partD_figure.png` when executed. Task 1 and Task 3 also
 produce the saved chart and palette-analysis figures described in their
 notebooks.
+
+## Assignment 4
+
+Assignment 4 covers **Week 4 — Time-Series, Proportions & Hierarchies** in `Assignment 4/`:
+
+| Notebook | Topic | Data |
+| --- | --- | --- |
+| `task1.ipynb` | Rebuild & diagnose 9 upstream-broken charts (Parts A) | `case01`–`case09` |
+| `task2.ipynb` | Window reports, smoothers, seasonal decomposition & lag (Part B) | `sessions_hourly.csv` |
+| `task3.ipynb` | Part-to-whole legality & reader ranking experiment (Part C) | `shares_eight.csv`, `case08`, `case09` |
+| `task4.ipynb` | 2×2 e-commerce review figure exported at 300 DPI (Part D) | `sessions_hourly.csv`, `revenue_catalogue.csv` |
+| `task5.ipynb` | Written justification & window ethics clause (Part E) | `partD_figure.png` |
+
+## Assignment 5
+
+Assignment 5 covers **Week 5 — Multivariate Data & Geospatial Visualization** in `Assignment 5/`:
+
+| Notebook | Topic | Data |
+| --- | --- | --- |
+| `task1.ipynb` | Rebuild & diagnose 9 encoding/geography charts (Part A) | `health_indicators.csv`, `district_health.csv`, `districts.geojson`, `case05`, `smallarea_cases.csv`, `region_profiles.csv` |
+| `task2.ipynb` | Size range, overplotting, scaling/PCA, projection & Poisson funnel (Part B) | `health_indicators.csv`, `scatter_dense.csv`, `districts.geojson`, `smallarea_cases.csv` |
+| `task3.ipynb` | Two-map reader activity (`partC_reader_results.csv`) (Part C) | `county_crime.csv`, `districts.geojson` |
+| `task4.ipynb` | 4-variable bubble, rank-scaled PCP & normalized choropleth (Part D) | `health_indicators.csv`, `district_health.csv`, `districts.geojson` |
+| `task5.ipynb` | Written justification & counterfactual (Part E) | `partD1`–`partD3` |
+
+## Assignment 6
+
+Assignment 6 covers **Week 6 — Class Task: National Grid Integration Checkpoint** in `Assignment 6/`:
+
+| Notebook | Topic | Data |
+| --- | --- | --- |
+| `task1.ipynb` | Audit, clean 11 defects, write `clean/` & `partA_decisions.md` (Task A) | `district_grid.csv`, `grid_daily.csv`, `generation_mix.csv`, `regions.geojson` |
+| `task2.ipynb` | Three exploratory charts on energy, solar & reliability (Task B) | `clean/*.csv` |
+| `task3.ipynb` | Normalized board figure (`partC_board_figure.png`) & counterfactual (Task C) | `clean/*.csv`, `regions.geojson` |
+
+## Assignment 7
+
+Assignment 7 covers **Week 7 — The Dashboard: Federal Transit Authority** in `Assignment 7/`:
+
+| Notebook | Topic | Data |
+| --- | --- | --- |
+| `task1.ipynb` | Audit & clean 14 defects across 4 files, write `clean/` & `partA_decisions.md` (Task A) | `district_transit.csv`, `routes.csv`, `ridership_daily.csv`, `fare_revenue.csv`, `regions.geojson` |
+| `task2.ipynb` | Static 2×2 spine & `rate_decomposition` Simpson's reversal (Task B) | `clean/*.csv` |
+| `task3.ipynb` | Plain-Matplotlib `LinkedBrush` + double-counting contract (Task C) | `clean/routes_clean.csv` |
+| `task4.ipynb` | One-screen board dashboard (`partD_dashboard.png`) with zero channel conflicts (Task D) | `clean/*.csv`, `regions.geojson` |
+| `task5.ipynb` | Methodology, counterfactual & ethics note (Task E) | `partD_dashboard.png` |
+
+## Assignment 8
+
+Assignment 8 covers **Week 8 — The Wide File: Preprocessing, EDA & PCA** in `Assignment 8/`:
+
+| Notebook | Topic | Data |
+| --- | --- | --- |
+| `task1.ipynb` | Audit & clean 20 defects across 48 columns, write `clean/` & `partA_decisions.md` (Task A) | `screening_panel.csv`, `lab_batches.csv`, `district_health.csv`, `regions.geojson` |
+| `task2.ipynb` | Statistics table, MNAR missingness & HbA1c imputation priced (Task B) | `clean/screening_panel_clean.csv` |
+| `task3.ipynb` | 4 exploratory figures & Simpson's `activity_score` vs cholesterol reversal (Task C) | `clean/screening_panel_clean.csv` |
+| `task4.ipynb` | `pca_five.csv` check, scale sensitivity & standardised PCA (`partD_pca.png`) (Task D) | `pca_five.csv`, `clean/screening_panel_clean.csv` |
+| `task5.ipynb` | After-outcome (`meds_dispensed`) & selection-before-CV leakage audit (Task E) | `clean/screening_panel_clean.csv` |
